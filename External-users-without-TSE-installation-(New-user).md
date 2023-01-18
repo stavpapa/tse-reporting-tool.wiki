@@ -28,7 +28,7 @@ We kindly ask the users to follow the instructions below to install the most upd
 5. Open the extracted folder and check that it contains:
    * 1 folder named _**config**_.
    * 1 executable file _**TSE.exe**_.
-   * a _**jre**_ or _**jre_86**_ folder (depending on version).
+   * a _**jre**_ or _**jre_x86**_ folder (depending on version).
 
 6.  If you downloaded the 32-bit version, your main folder should contain two folders (“config” and “jre_x86”), as well as the TSE.exe file. 
     ![](images/efsa-tse-installer-win-32bit.png)
