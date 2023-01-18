@@ -31,10 +31,7 @@ We kindly ask the users to follow the instructions below to install the most upd
    * a _**jre**_ or _**jre_x86**_ folder (depending on version).
 
 6.  If you downloaded the 32-bit version, your main folder should contain two folders (“config” and “jre_x86”), as well as the TSE.exe file. 
-   
-  <p align="center">
-      <img src="images/efsa-tse-installer-win-32bit.png" alt="Image"/>
-  </p>
+    ![](images/efsa-tse-installer-win-32bit.png)
     
     If you downloaded the 64-bit version, your main folder should contain two folders (“config” and “jre”), as well as the TSE.exe file. 
   ![](images/efsa-tse-installer-win-64bit.png)
