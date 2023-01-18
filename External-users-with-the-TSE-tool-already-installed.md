@@ -14,10 +14,14 @@ EFSA has released a new installer for the TSE reporting tool using openJRE.
   - If you see a folder named `jre_x86` download **[32-bit](/openefsa/tse-reporting-tool/releases/latest/download/EFSA-TSE-data-submission-tool-installer-win-32bit.zip)**
 
 4. If you downloaded the 32-bit version, your main folder should contain two folders (“config” and “jre_x86”), as well as the TSE.exe file. 
-    ![](images/efsa-tse-installer-win-32bit.png)
+    <p align="center">
+      <img src="images/efsa-tse-installer-win-32bit.PNG" alt="Image"/>
+    </p>
     
     If you downloaded the 64-bit version, your main folder should contain two folders (“config” and “jre”), as well as the TSE.exe file. 
-  ![](images/efsa-tse-installer-win-64bit.png)
+    <p align="center">
+      <img src="images/efsa-tse-installer-win-64bit.PNG" alt="Image"/>
+    </p>
   
   4.	Launch the `TSE.exe` to get the latest version of the TSE tool.
 
