@@ -31,10 +31,14 @@ We kindly ask the users to follow the instructions below to install the most upd
    * a _**jre**_ or _**jre_x86**_ folder (depending on version).
 
 6.  If you downloaded the 32-bit version, your main folder should contain two folders (“config” and “jre_x86”), as well as the TSE.exe file. 
-    ![](images/efsa-tse-installer-win-32bit.png)
+    <p align="center">
+      <img src="images/installer_error.png" alt="Image"/>
+  </p>
     
     If you downloaded the 64-bit version, your main folder should contain two folders (“config” and “jre”), as well as the TSE.exe file. 
-  ![](images/efsa-tse-installer-win-64bit.png)
+  <p align="center">
+      <img src="images/installer_error.png" alt="Image"/>
+  </p>
 
 7.	Double click on the 'TSE.exe' file to start the installation. The launcher will automatically check on GitHub for the latest official release of the TSE data reporting tool and will install it into your local folder. Make sure you are connected to the internet before launching the application. The time needed for the installation can vary from less than a minute to around 5 minutes, depending on the operating system and the internet connection
 
