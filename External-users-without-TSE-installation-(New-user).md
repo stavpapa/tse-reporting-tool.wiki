@@ -59,6 +59,7 @@ We kindly ask the users to follow the instructions below to install the most upd
       <img src="images/installer_error.png" alt="Image"/>
   </p>
 
+_If the connection problem persists even if you are connected to the Internet then you will need to change the proxy parameters as explained [here](ProxyConfiguration)._
 
 _Note that the application shall always be launched from the **TSE.exe** file in order to allow the system to check for updates._
 You can add shortcut to your desktop in order to be able to directly access the tool.
