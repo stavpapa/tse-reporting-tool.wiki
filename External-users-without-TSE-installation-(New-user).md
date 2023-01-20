@@ -28,7 +28,7 @@ We kindly ask the users to follow the instructions below to install the most upd
 5. Open the extracted folder and check that it contains:
    * 1 folder named _**config**_.
    * 1 executable file _**TSE.exe**_.
-   * a _**jre**_ or _**jre_x86**_ folder (depending on version).
+   * a _**jre_x86**_ or _**jre**_ folder (for the 32 and 64-bit version respectively).
 
 6.  If you downloaded the 32-bit version, your main folder should contain two folders (“config” and “jre_x86”), as well as the TSE.exe file. 
     <p align="center">
