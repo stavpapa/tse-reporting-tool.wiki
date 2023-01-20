@@ -53,7 +53,7 @@ We kindly ask the users to follow the instructions below to install the most upd
   </p>
 
   - If no errors are shown, then continue to the [First Configuration](First-Configuration) section.
-  - If the following error message appears after launching the application the reason could be that you do not own admin rights in the system. In this case, please ask for support to IT administrators in your organisation.
+  - If the following error message appears after launching the application the reason could be that you do not own admin rights in the system. In this case, try to install the software in another drive (if available) or refer to the Information Technology (IT) colleagues of your organisation.
 
   <p align="center">
       <img src="images/installer_error.png" alt="Image"/>
